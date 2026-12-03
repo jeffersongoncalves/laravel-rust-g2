@@ -2,6 +2,10 @@
 
 # Laravel Rust G2
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-g2?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-g2/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-g2/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-g2/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-g2?style=flat-square)](LICENSE.md)
+
 [G2](https://www.g2.com) Data API client for [Laravel for Rust](https://laravel.com/rust): reviews (survey responses), products, reports, competitor comparisons, categories and buyer-intent tracking events. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-g2](https://github.com/jeffersongoncalves/laravel-g2).
